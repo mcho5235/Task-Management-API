@@ -88,7 +88,7 @@ Access the database at: http://localhost:8080/h2-console
 
 1. Clone the repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/task-management-api.git
+git clone https://github.com/mcho5235/Task-Management-API.git
 ```
 
 2. Navigate to the project directory
